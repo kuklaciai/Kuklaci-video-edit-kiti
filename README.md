@@ -1,6 +1,12 @@
 # Kuklaci Video Edit Kiti
 
+![Kuklacı Video Edit Kiti](gorseller/kapak.png)
+
 Yapay zeka ajanıyla video yapmak için sıra, araç listesi, kontrol listesi ve yerel altyazı aracı.
+
+**[Başla](#başlamak-için)** · [Brif şablonu](BRIF-SABLONU.md) · [Stil şablonu](STIL-SABLONU.md) · [Kontrol listesi](KONTROL-LISTESI.md) · [YouTube](https://www.youtube.com/@kuklaciai)
+
+Windows &nbsp;|&nbsp; FFmpeg ve uv &nbsp;|&nbsp; [MIT lisansı](LICENSE)
 
 Başkalarının araçları burada kopyalanmaz, kendi sayfalarına link verilir.
 
